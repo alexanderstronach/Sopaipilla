@@ -71,7 +71,7 @@ $$\frac{\partial M}{\partial t}=D\left[\frac{1}{r}\frac{\partial}{\partial r}\le
 
 ## 3. Esquema del sistema
 
-![Esquema del sistema](figures/esquema_sistema.png)
+![Esquema del sistema](filess/esquema_sistema.png)
 
 *Izquierda:* el leño en el aire; las flechas azules son el agua que sale por el manto y por las caras de corte, y la zona verde es el cuarto que se simula. *Derecha:* el dominio de cálculo, con la ecuación, la condición inicial y las cuatro condiciones de borde. Las fronteras azules intercambian agua con el aire y las grises discontinuas son de simetría.
 
